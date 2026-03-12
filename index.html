@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>F1 News - Velocidade Máxima</title>
+
+    <style>
+        /* 1. Reset e Estrutura para Rodapé Fixo */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            /* GIF de Fundo */
+            background-image: url("https://stories.uq.edu.au/contact-magazine/formula-1/assets/gWKsvlRieF/f1-content.gif");
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* 2. Cabeçalho */
+        header {
+            background-color: #e10600;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* 3. Banner Transparente */
+        .banner {
+            width: 100%;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            /* Sombra no texto para destacar do GIF */
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+        }
+
+        .banner h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* 4. Seção de Conteúdo Legível */
+        .noticia {
+            flex: 1; /* Empurra o rodapé para baixo */
+            padding: 40px;
+            max-width: 800px;
+            margin: 20px auto; 
+            line-height: 1.8;
+            color: #ffffff;
+            /* Fundo escuro leve para dar contraste com o GIF */
+            background-color: rgba(0, 0, 0, 0.75); 
+            border-radius: 8px; /* Bordinha arredondada para ficar moderno */
+            border-left: 5px solid #e10600; /* Detalhe lateral F1 */
+        }
+
+        .noticia h2 {
+            margin-bottom: 20px;
+            color: #e10600;
+            font-size: 1.8rem;
+        }
+
+        .destaque {
+            font-weight: bold;
+            color: #e10600; /* Mudei para vermelho para destacar no fundo escuro */
+        }
+
+        /* 5. Rodapé */
+        footer {
+            background-color: #15151e;
+            color: #909090;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav><strong>F1 WORLD CHAMPIONSHIP</strong></nav>
+    </header>
+
+    <main class="noticia-container"> <div class="banner">
+            <h1>GP de Interlagos</h1>
+            <p>A emoção da velocidade no coração do Brasil.</p>
+        </div>
+
+        <section class="noticia">
+            <h2>Últimas Notícias</h2>
+            <p>
+                O final de semana em Interlagos promete ser histórico. Com a disputa pelo título 
+                cada vez mais acirrada, os pilotos enfrentam o desafio técnico do setor 2 enquanto 
+                buscam a <span class="destaque">velocidade máxima</span> na reta dos boxes.
+            </p>
+            <br>
+            <p>
+                As equipes já começaram os ajustes aerodinâmicos para lidar com a altitude de São Paulo, 
+                onde o ar mais rarefeito exige <span class="destaque">estratégia e precisão absoluta</span> 
+                dos engenheiros.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 F1 News - Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
